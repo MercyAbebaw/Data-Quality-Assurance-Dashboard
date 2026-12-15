@@ -1,4 +1,5 @@
 SQL Analysis
+
 This folder contains SQL scripts used for data quality assurance and anomaly detection.
 
 Key Analyses
